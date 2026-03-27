@@ -1,0 +1,93 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Open Sans", sans-serif;
+}
+
+body {
+  background-color: #f9fafb;
+}
+
+/* Sidebar */
+.sidebar {
+  background-color: #ffffff;
+  min-height: 100vh;
+  padding: 20px;
+  border-right: 1px solid #e5e7eb;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #03c9d7;
+  color: white;
+  padding: 15px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Page Content */
+.page-content {
+  padding: 20px;
+  margin-top: 10px;
+}
+
+/* Links */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+/* Sidebar Links */
+.sidebar ul li {
+  margin-bottom: 15px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.sidebar ul li:hover {
+  color: #03c9d7;
+}
+
+/* Buttons */
+button {
+  border: none;
+  padding: 8px 12px;
+  background-color: #03c9d7;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #029fae;
+}
+
+/* Cards */
+.card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+  margin-bottom: 20px;
+}
+
+/* Chart container */
+.chart-container {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .sidebar {
+    width: 200px;
+  }
+}
